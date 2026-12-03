@@ -1,0 +1,5 @@
+mcp==1.30.0
+httpx==0.28.1
+langchain-groq==1.2.1
+mcp-use==1.7.1
+python-dotenv==1.0.1
